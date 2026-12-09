@@ -21,7 +21,7 @@
   <ItemGroup>
     <PackageReference Include="Kalicz.StrongTypes" Version="2.0.1" />
     <PackageReference Include="Marten" Version="9.64.0" />
-    <PackageReference Include="Npgsql.OpenTelemetry" Version="10.0.4" />
+    <PackageReference Include="Npgsql.OpenTelemetry" Version="11.0.0" />
     <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.21.0" />
     <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.21.0" />
     <PackageReference Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.21.0" />
@@ -29,6 +29,8 @@
     <PackageReference Include="OpenTelemetry.Instrumentation.Runtime" Version="1.21.0" />
     <PackageReference Include="Sentry.AspNetCore" Version="7.1.0" />
     <PackageReference Include="Sentry.OpenTelemetry.Exporter" Version="7.1.0" />
+    <!-- Marten's default Weasel version reads the removed Multiplexing property when acquiring locks with Npgsql 11. -->
+    <PackageReference Include="Weasel.Postgresql" Version="9.51.1" />
   </ItemGroup>
 
 </Project>
