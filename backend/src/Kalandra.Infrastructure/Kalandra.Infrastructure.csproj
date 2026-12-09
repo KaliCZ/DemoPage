@@ -17,8 +17,8 @@
     <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="11.0.0" />
     <PackageReference Include="Microsoft.Extensions.Http" Version="11.0.0" />
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.0" />
-    <PackageReference Include="Supabase.Gotrue" Version="8.15.0" />
-    <PackageReference Include="Supabase.Storage" Version="8.15.0" />
+    <PackageReference Include="Supabase.Gotrue" Version="8.16.0" />
+    <PackageReference Include="Supabase.Storage" Version="8.16.0" />
   </ItemGroup>
 
 </Project>

@@ -57,7 +57,7 @@ public class SupabaseStorageService(
     public async Task PingAsync(CancellationToken ct)
     {
         var searchOptions = new SearchOptions { Limit = 1 };
-        await storage.From(BucketName).List(path: "", options: searchOptions);
+        await storage.From(BucketName).ListAsync(path: "", options: searchOptions, ct);
     }
 
 
@@ -69,7 +69,7 @@ public class SupabaseStorageService(
         try
         {
             var paths = uploaded.Select(f => f.StoragePath).ToList();
-            await bucket.Remove(paths);
+            await bucket.RemoveAsync(paths);
         }
         catch (Exception ex)
         {
